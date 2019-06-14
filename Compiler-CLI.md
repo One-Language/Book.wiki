@@ -7,6 +7,7 @@
 **Gnu/Linux**
 
 ```python
+
  /usr/local/bin/et 
 
    ```
@@ -27,9 +28,12 @@
 
 **Windows**
 
+<!--- c:/et/et.exe  -->
+
 ```python
 
-c:/et/et.exe 
+c:\Users\user\AppData\Local
+
 
 ```
 
