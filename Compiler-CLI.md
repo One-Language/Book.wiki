@@ -28,11 +28,9 @@
 
 **Windows**
 
-<!--- c:/et/et.exe  -->
-
 ```python
 
-c:\Users\user\AppData\Local
+c:/et/et.exe 
 
 
 ```
